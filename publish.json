@@ -1,11 +1,11 @@
 {
-  "android": "AnimeShelf-Android-5.0.apk",
-  "windows": "AnimeShelf-Windows-5.0.zip",
-  "html": "AnimeShelf-Offline-5.0.html",
+  "android": "AnimeShelf-Android-5.1.apk",
+  "windows": "AnimeShelf-Windows-5.1.zip",
+  "html": "AnimeShelf-Offline-5.1.html",
   "assets": {
-    "AnimeShelf-Android-5.0.apk": "8347ff29a406f558be45bbcbc4af80aa32b48f3e5b72598bd2fa341197896b95",
-    "AnimeShelf-Windows-5.0.zip": "28857163309f6868af3ce5730ec7729b4dc434577e06b9b1c578696bb4e2a926"
+    "AnimeShelf-Android-5.1.apk": "92c1d8630ec4ea6470ce792f0e334be15cb6d4cda5103f5ca01ae53c6560b30a",
+    "AnimeShelf-Windows-5.1.zip": "ad80a89280b93aac915ce09248c8d23c817ef4dfd5b4a913b15263b135a31fa2"
   },
-  "htmlHash": "0623b8e6a18d5acb04b937483637189daf428e39485385d338310ae401e56b02",
-  "version": "v5.0.0"
+  "htmlHash": "ec7a8444b4f93787e015834d7635bc74c3ab3ce319fdb2dfa6f2002a7363d839",
+  "version": "v5.1.0"
 }

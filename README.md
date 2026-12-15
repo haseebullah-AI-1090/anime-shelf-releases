@@ -23,8 +23,15 @@ Your saved progress lives on your device. Imported books stay in local storage a
 
 Online catalogue mode queries third-party services for artwork and release data. Reader and viewing links open external sites. Availability and episode numbering vary. This app does not host anime or manga.
 
-## Updates
+## Updating from 5.0
 
-The app checks the signed channel when open. Choose **Settings → Check now** to run a manual check, then **Back up and apply** for compatible updates. Native feature upgrades require the matching installer. Always verify your data before removing a previous installation.
+Keep your installation and profile. Open the app online, choose **Settings → Check now** and select **Back up and apply**. Repeat on the second device. Future compatible updates can apply automatically when idle. Native Android changes still require an APK update.
 
-Code and signing material are maintained separately. This repository distributes releases only.
+## What changed
+
+- Open settings with the gear in the upper right. Pairing, online updates and artwork storage have their own controls. Tap outside ordinary dialogs to close.
+- Choose **Pair & sync** on both devices. Show one QR and scan it on the other device, select an image or enter the private key. Keep it private. Sync now sends large shelves in encrypted batches and retries initial connections.
+- The 5.0 Android package supports picking a saved QR image after the in-app upgrade. For live camera scanning install the signed 5.1 APK over the existing app and grant camera access when scanning.
+- Saved posters and banners reopen offline. Missing art downloads when online. Availability depends on catalogue coverage.
+- Browse daily Discover picks, hide recommendations, explore more titles and see weekly and monthly schedules in local time.
+- Profiles, anime progress and manga bookmarks stay on your device. Back up your profile before switching devices. Pairing is for anime progress. Local manga files need separate transfer.
