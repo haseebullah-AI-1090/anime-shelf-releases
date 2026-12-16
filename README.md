@@ -23,15 +23,13 @@ Your saved progress lives on your device. Imported books stay in local storage a
 
 Online catalogue mode queries third-party services for artwork and release data. Reader and viewing links open external sites. Availability and episode numbering vary. This app does not host anime or manga.
 
-## Updating from 5.0
+## Anime Shelf Plus 5.2
 
-Keep your installation and profile. Open the app online, choose **Settings → Check now** and select **Back up and apply**. Repeat on the second device. Future compatible updates can apply automatically when idle. Native Android changes still require an APK update.
+Use Settings → Check now in 5.0 or 5.1. Accept the verified update if prompted. Keep your current installation and backup.
 
-## What changed
-
-- Open settings with the gear in the upper right. Pairing, online updates and artwork storage have their own controls. Tap outside ordinary dialogs to close.
-- Choose **Pair & sync** on both devices. Show one QR and scan it on the other device, select an image or enter the private key. Keep it private. Sync now sends large shelves in encrypted batches and retries initial connections.
-- The 5.0 Android package supports picking a saved QR image after the in-app upgrade. For live camera scanning install the signed 5.1 APK over the existing app and grant camera access when scanning.
-- Saved posters and banners reopen offline. Missing art downloads when online. Availability depends on catalogue coverage.
-- Browse daily Discover picks, hide recommendations, explore more titles and see weekly and monthly schedules in local time.
-- Profiles, anime progress and manga bookmarks stay on your device. Back up your profile before switching devices. Pairing is for anime progress. Local manga files need separate transfer.
+- AMOLED is the new default. Choose any other theme under Appearance.
+- Start typing a title in + Anime. Choose a matching series to see released TV episodes by season. Use **All** next to a season or **Watched all released episodes** for the series, then save. Specials and movies are separate.
+- Online checks use TVmaze and AniList to supplement the catalogue. Results depend on title matching and broadcast data. Existing progress stays intact when seasons can be matched safely.
+- Anime Village opens saved episode links, known seasons, or a targeted web search when no match is available. Episode IDs vary by provider.
+- High quality keeps original artwork where supported. Public images may use wsrv.nl for offline compatibility. Storage depends on available device space.
+- In Pair & sync, use **Scan with camera** or choose a QR image. Android installations originally using the 5.0 APK need a one-time APK update for live camera access. Install over your existing app and grant camera access when prompted.
